@@ -1,0 +1,15 @@
+  body {
+        font-family: Arial, sans-serif;
+    }
+
+    form {
+        width: 300px;
+    }
+
+    input, select, button {
+        width: 100%;
+        padding: 6px;
+        margin-top: 4px;
+    }
+
+   
